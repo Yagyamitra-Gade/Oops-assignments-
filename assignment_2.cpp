@@ -11,8 +11,9 @@
   string s_gender;
 
   void display()
-  {
-     cout<<" #### STUDENT DETAILS #### "<<endl;
+  {  cout<<"#########################"<<endl;
+     cout<<"#### STUDENT DETAILS ####"<<endl;
+     cout<<"#########################"<<endl;
      cout<<"STUDENT NAME IS : "<<s_name<<endl;
      cout<<"STUDENT ID IS : "<<s_id<<endl;
      cout<<"STUDENT ROLL.NO IS :"<<s_rollno<<endl;

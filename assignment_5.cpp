@@ -17,8 +17,10 @@ public:
     }
 
     void display()
-    { 
-        cout<<"#### STUDENT DETAILS  #### " <<endl;        cout << "NAME OF STUDENT IS :" << this->name << endl;
+    {   cout<<"##########################"<<endl;
+        cout<<"#### STUDENT DETAILS  #### " <<endl;      
+        cout<<"##########################"<<endl;
+        cout << "NAME OF STUDENT IS :" << this->name << endl;
         cout << "ROLL.NO OF STUDENT IS : " << this->rollno << endl;
         cout << "PERCENTAGE OF STUDENT IS : " << this->percentage << endl;
         cout << "MARKS OF STUDENT IS : " << this->marks << endl;

@@ -9,8 +9,9 @@ class employee_information
   string emp_gender;
 
   void display()
-  {
+  { cout<<"##########################"<<endl;
     cout<<"#### EMPLOYEE DETAILS ####"<<endl;
+    cout<<"##########################"<<endl;
     cout<<"EMPLOYEE ID IS : "<<emp_ID<<endl;
     cout<<"EMPLOYEE NAME IS : "<<emp_name<<endl;
     cout<<"EMPLOYEE AGE IS : "<<emp_age<<endl;

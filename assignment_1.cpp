@@ -10,8 +10,9 @@ class book_details
   float price;
 
   void display_information()
-  {
-     cout<<" #### BOOK_DETAILS #### "<<endl;
+  {  cout<<"######################"<<endl;
+     cout<<"#### BOOK_DETAILS #### "<<endl;
+     cout<<"######################"<<endl;
      cout<<"Book Id is : "<<bookID<<endl;
      cout<<"Book name is : "<<name<<endl;
      cout<<"Book Publisher :

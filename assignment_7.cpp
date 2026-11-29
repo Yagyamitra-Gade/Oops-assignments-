@@ -9,8 +9,9 @@ public:
     long contact;
 
     void display()
-    {
+    {   cout<<"###########################"<<endl;
         cout<<"##### STUDENT DETAILS #####"<<endl;
+        cout<<"###########################"<<endl;
         cout<<"NAME OF STUDENT IS     : "<<name<<endl;
         cout<<"AGE OF STUDENT IS      : "<<age<<endl;
         cout<<"CONTACT OF STUDENT IS  : "<<contact<<endl;

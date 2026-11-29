@@ -21,8 +21,9 @@ public:
     int c_speed;
 
     void showcar()
-    {  
+    {   cout << "#######################" << endl;
         cout << "##### CAR DETAILS #####" << endl;
+        cout << "#######################" << endl;
         display();
         cout << "CAR MODEL IS : " << c_model << endl;
         cout << "CAR COLOUR IS : " << c_colour << endl;
@@ -39,8 +40,9 @@ public:
     int b_speed;
 
     void showbike()
-    { 
+    {   cout << "########################" << endl;
         cout << "##### BIKE DETAILS #####" << endl;
+        cout << "########################" << endl;
         display(); 
         cout << "BIKE MODEL IS : " << b_model << endl;
         cout << "BIKE COLOUR IS : " << b_colour << endl;
@@ -57,8 +59,9 @@ public:
     int bus_speed;
 
     void showbus()
-    { 
+    {   cout << "#######################" << endl;
         cout << "##### BUS DETAILS #####" << endl;
+        cout << "#######################" << endl;
         display();
         cout << "BUS MODEL IS : " << bus_model << endl;
         cout << "BUS COLOUR IS : " << bus_colour << endl;

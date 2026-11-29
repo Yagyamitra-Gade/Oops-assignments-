@@ -8,8 +8,9 @@ class person
     string gender;
 
     void display()
-    {
+    {   cout<<"##############################"<<endl;
         cout<<"##### PERSON INFORMATION ##### \n"<<endl;
+        cout<<"##############################"<<endl;
         cout<<"FIRST NAME OF PERSON IS : "<<first_name<<endl;
         cout<<"LAST NAME OF PERSON IS  : "<<last_name<<endl;
         cout<<"GENDER OF PERSON IS     :\n"<<gender<<endl;

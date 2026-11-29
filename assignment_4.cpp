@@ -15,8 +15,9 @@ class book
        book_publisher = "NCERT";
     }
     void display()
-    {
+    {  cout<<"####################"<<endl;
        cout<<"#### BOOK STORE ####"<<endl;
+       cout<<"####################"<<endl;
        cout<<"BOOK NAME IS "<<book_name<<endl;
        cout<<"BOOK ID IS : "<<book_ID<<endl;
        cout<<"BOOK PUBLISHER IS : "<<book_publisher<<endl;

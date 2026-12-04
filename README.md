@@ -21,3 +21,5 @@
 10. A data analysis application compares different types of values, such as student marks, product prices, and sensor readings. Design a generic function that determines the larger of two values regardless of their data type.
 
 11. A scheduling application frequently exchanges values such as employee IDs, room numbers, and task priorities during resource allocation. Design a reusable function that performs the swap operation for different types of data.
+
+12.An educational software system stores different kinds of information, including integers, decimal values, and text. Design a generic class that can store and display data without creating separate classes for each data type.

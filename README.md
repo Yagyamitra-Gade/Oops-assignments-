@@ -22,8 +22,7 @@
 
 11. A scheduling application frequently exchanges values such as employee IDs, room numbers, and task priorities during resource allocation. Design a reusable function that performs the swap operation for different types of data.
 
-12.An educational software system stores different kinds of information, including integers, decimal values, and text.  
-Design a generic class that can store and display data without creating separate classes for each data type.
+12. An educational software system stores different kinds of information, including integers, decimal values, and text. Design a generic class that can store and display data without creating separate classes for each data type.
 
 13. A college intends to preserve student information even after the application is closed. Design a module that stores student records permanently in a file and retrieves them whenever required.
 
